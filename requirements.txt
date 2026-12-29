@@ -1,0 +1,12 @@
+# Raspberry Pi side of the elevator
+RPi.GPIO
+pad4pi
+drivers            # I2C 16x2 LCD driver used by the keypad/LCD module (pip install drivers)
+opencv-python
+mediapipe
+face-recognition
+numpy
+SpeechRecognition
+
+# Node/ros_node.py also needs ROS 2 (rclpy, std_msgs). Those come with the ROS 2
+# distribution installed on the Pi, not from pip.
